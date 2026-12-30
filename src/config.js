@@ -71,6 +71,7 @@ export const CONFIG = {
                 owner: "ujjwalvivek",
                 name: "thereckoning",
                 tracked: true,
+                private: true,
             },
             {
                 alias: "root",
